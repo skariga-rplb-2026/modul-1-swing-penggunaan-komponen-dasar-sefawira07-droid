@@ -18,8 +18,10 @@ public class fwarung extends javax.swing.JFrame {
      */
     public fwarung() {
         initComponents();
+        rdgCaraBayar.add(rdoCash);
+        rdgCaraBayar.add(rdoBCA);
+        rdgCaraBayar.add(rdoMandiri);
     }
-
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -30,6 +32,7 @@ public class fwarung extends javax.swing.JFrame {
     private void initComponents() {
 
         rdgCaraBayar = new javax.swing.ButtonGroup();
+        jSeparator1 = new javax.swing.JSeparator();
         jLabel1 = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
         chkSoto = new javax.swing.JCheckBox();
@@ -438,6 +441,7 @@ public class fwarung extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JPanel jPanel1;
+    private javax.swing.JSeparator jSeparator1;
     private javax.swing.JLabel lblCaraBayar;
     private javax.swing.JLabel lblTotal;
     private javax.swing.ButtonGroup rdgCaraBayar;
